@@ -1,7 +1,7 @@
 ######################################################
 # Exploration of subclustering 
 #
-# GOAL: Test to see if we can identify populations or subpopulations in the cnidophage cluster by reclustering cluster 22 (cnidopahges) 
+# GOAL: Test to see if we can identify populations or subpopulations in the cnidophage cluster by reclustering cluster 20 (cnidopahges) 
 ######################################################
 
 # ================= LIBRARIES ==========================
