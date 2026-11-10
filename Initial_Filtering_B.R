@@ -18,7 +18,7 @@ st=format(Sys.time(), "%Y-%m-%d")
 st
 # ================= DATA =================================
 ### Set working directory 
-setwd("/Volumes/MyPassport_Lopez/4_bssc_cerata_Oct2026/outs")
+setwd("4_bssc_cerata_Oct2026/outs")
 ### Read count matrix from 10X CellRanger hdf5 file
 sobj.data <- Read10X_h5("filtered_feature_bc_matrix.h5")
 
@@ -75,16 +75,13 @@ p2 <- ggplot(nCounts, aes(x=index, y=nCount_RNA)) +
 
 p <- p1 + p2
 p
-setwd("/Users/rlopez-anido/RGGS/21_Chapters/Chapter1/0_NewGTF_Oct2026/R_plots")
-ggsave(paste("QC/Bssccerata_b_qcplots",st, ".pdf", sep = ""), width = 25, height = 15, units = c('cm'))
-
 
 ## Quality control visualizations based on Seurat pipeline
 
 ## mitochondrial genes 
 ### get all mitochondrial genes from genome 
 
-bste_extended_filtered.gtf <- import("/Users/rlopez-anido/RGGS/21_Chapters/Bste_1.3/Oct_2026_GTF_troy/gtf/bste_extended_isoquant_filtered.gtf")
+bste_extended_filtered.gtf <- import("bste_extended_isoquant_filtered.gtf")
 
 mito.genes <- bste_extended_filtered.gtf[
   bste_extended_filtered.gtf$type == "gene" &
@@ -92,7 +89,6 @@ mito.genes <- bste_extended_filtered.gtf[
 ]$gene_id
 
 mito.genes <- sub("^MT-", "", mito.genes)
-
 
 sobj[["percent.mt"]] <- PercentageFeatureSet(sobj, features = intersect(mito.genes, rownames(sobj)))
 
@@ -105,14 +101,10 @@ VlnPlot(
   ncol = 3
 )
 
-ggsave(paste("QC/Bssccerata_b_seuratqcplots",st, ".pdf", sep = ""), width = 25, height = 15, units = c('cm'))
-
 
 plot1 <- FeatureScatter(sobj, feature1 = "nCount_RNA", feature2 = "percent.mt")
 plot2 <- FeatureScatter(sobj, feature1 = "nCount_RNA", feature2 = "nFeature_RNA")
 plot1 + plot2
-
-ggsave(paste("QC/Bssccerata_b_seuratqcplots",st, ".pdf", sep = ""), width = 25, height = 15, units = c('cm'))
 
 
 
@@ -121,7 +113,6 @@ ggsave(paste("QC/Bssccerata_b_seuratqcplots",st, ".pdf", sep = ""), width = 25, 
 sobj <- subset(sobj, subset = nFeature_RNA > 200 & nFeature_RNA < 4000 & nCount_RNA > 1000 & nCount_RNA < 30000 & percent.mt < 30) # modified for filtering outliers
 dim(sobj) #24817 10414 
 saveRDS(sobj, file = "sobj_filtered.rds")
-
 
 
 # ================= DOUBLETS  =================================
