@@ -1,6 +1,6 @@
 # ================= Introduction ===============================================
 # Modified from: https://github.com/0x644BE25/schizocardium_single-cell/blob/main/code/neighbor_joining.R
-# Script originally made by Dr. Carolyn Brewster (Bioinformaticist in the Sánchez Alvarado lab) 
+# Script originally made by Dr. Carolyn Brewster 
 # Bump et al. 2026 
 
 ######################################################
