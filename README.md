@@ -1,7 +1,7 @@
 # Lopez-Anido_et_al_2026
 
 
-## Scripts for space ranger (spatial transcriptomic analysis) 
+## sbatch scripts for space ranger (spatial transcriptomic analysis) 
 scripts based on pipeline from 10X genomics [https://www.10xgenomics.com/support/software/space-ranger/latest]
 
 - _spaceranger_mkref.sh_
@@ -20,7 +20,8 @@ scripts based on pipeline from 10X genomics [https://www.10xgenomics.com/support
 -
 -
 
-## Scripts for cell ranger (single-cell analysis) 
+## sbatch scripts for cell ranger (single-cell analysis) 
+scripts based on pipeline from 10X genomics [https://www.10xgenomics.com/support/software/cell-ranger/latest]
 
 
 ## R scripts for single-cell and spatial transcriptomic analyses 
