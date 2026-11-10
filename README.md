@@ -7,11 +7,10 @@ scripts based on pipeline from 10X genomics [https://www.10xgenomics.com/support
 - **spaceranger_mkref.sh** : generates reference for space ranger using _B. stephanieae_ improved GTF file and genome fasta file
 - **submit_spaceranger_count_BsILN8A_manual_Bste_1_3_Oct2026**: mapping BsILN8A (whole animal section 1) to reference 
 -**submit_spaceranger_count_BsILN8B_manual_Bste_1_3_Oct2026**: mapping BsILN8B (whole animal section 2) to reference 
--_submit_spaceranger_count_BsILN8C_manual_Bste_1_3_Oct2026_
-- _submit_spaceranger_count_BsILN8D_manual_Bste_1_3_Oct2026_
-- _submit_spaceranger_count_BsILN10A_manual_Bste_1_3_Oct2026_
--
--
+-**submit_spaceranger_count_BsILN8C_manual_Bste_1_3_Oct2026**: mapping BsILN8C (whole animal section 3) to reference 
+-**submit_spaceranger_count_BsILN8D_manual_Bste_1_3_Oct2026**: mapping BsILN8D (whole animal section 4) to reference 
+-**submit_spaceranger_count_BsILN10A_manual_Bste_1_3_Oct2026**: mapping BsILN10A (cerata only section 1) to reference 
+
 
 ## sbatch scripts for cell ranger (single-cell analysis) 
 scripts based on pipeline from 10X genomics [https://www.10xgenomics.com/support/software/cell-ranger/latest]
