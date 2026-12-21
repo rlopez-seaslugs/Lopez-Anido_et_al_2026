@@ -1,8 +1,10 @@
 # Lopez-Anido_et_al_2026
 
+[Preprint link](https://www.biorxiv.org/content/10.64898/2026.12.18.774921v1)
+
 
 ## sbatch scripts for space ranger (spatial transcriptomic analysis) 
-scripts based on pipeline from 10X genomics [https://www.10xgenomics.com/support/software/space-ranger/latest]
+scripts based on pipeline from [10X genomics](https://www.10xgenomics.com/support/software/space-ranger/latest)
 
 - **spaceranger_mkref.sh** : generates reference for space ranger using _B. stephanieae_ improved GTF file and genome fasta file
 - **submit_spaceranger_count_BsILN8A_manual_Bste_1_3_Oct2026**: mapping BsILN8A (whole animal section 1) to reference 
@@ -13,7 +15,7 @@ scripts based on pipeline from 10X genomics [https://www.10xgenomics.com/support
 
 
 ## sbatch scripts for cell ranger (single-cell analysis) 
-scripts based on pipeline from 10X genomics [https://www.10xgenomics.com/support/software/cell-ranger/latest]
+scripts based on pipeline from [10X genomics](https://www.10xgenomics.com/support/software/cell-ranger/latest)
 
 
 - **submit_cellranger_ref_Oct2026.sh** : generates reference for space ranger using _B. stephanieae_ improved GTF file and genome fasta file
