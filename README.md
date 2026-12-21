@@ -1,6 +1,6 @@
 # Lopez-Anido_et_al_2026
 
-[Preprint link](https://www.biorxiv.org/content/10.64898/2026.12.18.774921v1)
+[The molecular underpinnings of a novel phagocyte in the nudibranch Berghia stephanieae (Á. Valdés, 2005)](https://www.biorxiv.org/content/10.64898/2026.12.18.774921v1)
 
 
 ## sbatch scripts for space ranger (spatial transcriptomic analysis) 
