@@ -2,6 +2,8 @@
 
 [The molecular underpinnings of a novel phagocyte in the nudibranch _Berghia stephanieae (Á. Valdés, 2005)](https://www.biorxiv.org/content/10.64898/2026.12.18.774921v1)
 
+Rebecca N. Lopez-Anido, Luiza de Oliveira Saad, Chloe McGibbon, Teresa Attenborough, Kate A. Rawlinson, Peter W. Reddien, Jessica A. Goodheart
+
 
 ## sbatch scripts for space ranger (spatial transcriptomic analysis) 
 scripts based on pipeline from [10X genomics](https://www.10xgenomics.com/support/software/space-ranger/latest)
