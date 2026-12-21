@@ -1,6 +1,6 @@
 # Lopez-Anido_et_al_2026
 
-[The molecular underpinnings of a novel phagocyte in the nudibranch _Berghia stephanieae (Á. Valdés, 2005)](https://www.biorxiv.org/content/10.64898/2026.12.18.774921v1)
+[The molecular underpinnings of a novel phagocyte in the nudibranch Berghia stephanieae (Á. Valdés, 2005)](https://www.biorxiv.org/content/10.64898/2026.12.18.774921v1)
 
 Rebecca N. Lopez-Anido, Luiza de Oliveira Saad, Chloe McGibbon, Teresa Attenborough, Kate A. Rawlinson, Peter W. Reddien, Jessica A. Goodheart
 
